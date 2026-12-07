@@ -36,7 +36,7 @@ Full findings with evidence: [`docs/CAR_NOTES.md`](docs/CAR_NOTES.md). Rules eve
 
 ## Enabling ADB on the G700
 
-Saqr is installed over ADB, so the head unit's ADB mode has to be on once. These steps come from essa.qa's E Launcher guide, which has screenshots of each step: <https://essa.qa/elauncher/g700.php>.
+Saqr is installed over ADB, so the head unit's ADB mode has to be on once. These steps come from essa.qa's E Launcher guide, which has screenshots of each step: <https://essa.qa/elauncher/g700.php>. A full copy of the setup, in case that page goes offline, is in [docs/INSTALL.md](docs/INSTALL.md).
 
 **1. Open the Phone app and dial the engineering code** (`*#20240730#*` below firmware 00.03.36; the newer code changes every hour, use the guide's generator).
 
