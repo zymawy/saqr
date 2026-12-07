@@ -2,6 +2,8 @@
 
 Saqr is an Android Automotive 14 app for the Jetour G700 head unit (Chery `cheryidcpro`, Autolink gen4). It draws a floating launcher over the car UI, moves apps between the car's screens, puts an app in the middle of the dashboard bar while keeping the driver's numbers visible, and records trips and fill-ups. It does not replace the car's launcher, system apps or settings.
 
+> **Use at your own risk.** Saqr is unofficial software, provided "as is" with no warranty of any kind. Enabling ADB, opening the car's engineering menu, installing Saqr, and anything you do to your car with it or because of it is your own decision and your own risk. Saqr and its author (zymawy) accept no responsibility or liability for any damage to your car or other devices, lost data, a voided or refused warranty, fines, accidents, injury, or any other loss. Do not operate it while driving, and check that what you do is legal where you live. See the [Disclaimer](#disclaimer) and the [MIT license](LICENSE).
+
 ![Saqr home on the main screen (design mockup)](mockup/shots/01-home.png)
 
 ## What it does
@@ -75,6 +77,10 @@ scripts/    probe.sh, install.sh, shizuku-start.sh
 ## Safety
 
 Never touches system apps, flashing, OTA or engineering menus beyond enabling ADB, or driving functions. Checks the car is not in use before anything visible. Jetour, Chery and their logos are trademarks of their owners. Saqr is an independent project, not affiliated with or endorsed by them.
+
+## Disclaimer
+
+Saqr is an independent hobby project. It is not made, approved or supported by Jetour, Chery, Autolink or any dealer, and using it may affect your warranty or service. Everything in this repository, including the code, scripts, docs and setup steps, is shared for information only and is used entirely at your own risk. To the fullest extent the law allows, Saqr and its author (zymawy) are not liable for any direct, indirect or consequential damage, loss or claim that comes from using, installing or relying on it, whether to your car, your devices, your data, you or anyone else. If you do not accept this, do not use Saqr.
 
 ## License
 
