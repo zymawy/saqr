@@ -1,0 +1,107 @@
+/* Floating launcher, app grid, send sheet, home. */
+#menu{position:absolute;inset:0;z-index:20;pointer-events:none}
+.m-scrim{position:absolute;inset:0;background:rgba(0,0,0,0);transition:background 220ms}
+/* Nothing is drawn behind the open cluster unless the user turns on "Dim behind menu". */
+#menu.open .m-scrim{pointer-events:auto}
+#menu.open.dim .m-scrim{background:rgba(0,0,0,.2)}
+.m-anchor{position:absolute;width:0;height:0}
+/* Centre button: near-black disc with the car maker's mark. It wears the Saqr mark or the user's photo by choice. */
+.mc{position:absolute;left:-82.5px;top:-82.5px;width:165px;height:165px;border-radius:50%;pointer-events:auto;display:grid;place-items:center;overflow:hidden;
+  background:#1a1a1e;color:#fff;border:1px solid rgba(255,255,255,.22);box-shadow:0 10px 30px rgba(0,0,0,.5);transition:transform 220ms var(--spring)}
+.mc:active{transform:scale(.92)}
+.mc .mo{display:grid;place-items:center;width:100%;height:100%}
+.mc .mo.saqr{background:#e8a33d}
+.mc img.mo{object-fit:cover}
+.mi{position:absolute;left:calc(var(--mi) / -2);top:calc(var(--mi) / -2);width:var(--mi);height:var(--mi);border-radius:50%;
+  opacity:0;transform:translate(0,0) scale(.2);pointer-events:none;color:#fff;
+  transition:transform 220ms var(--spring) var(--d),opacity 160ms ease var(--d)}
+#menu.open .mi{opacity:1;transform:translate(var(--tx),var(--ty)) scale(1);pointer-events:auto}
+.mi:active{transform:translate(var(--tx),var(--ty)) scale(.92)}
+.mi .mg{width:100%;height:100%;display:grid;place-items:center;border-radius:50%}
+/* Ring and app bubbles: liquid glass. The page behind shows through blurred, with a bright rim, a highlight
+   at the top and a soft shadow inside the bottom edge. Large for Back and Home, small for the rest. */
+.mi.glass .mg,.mi.bub .mg{backdrop-filter:blur(16px) saturate(1.5) brightness(1.12);-webkit-backdrop-filter:blur(16px) saturate(1.5) brightness(1.12);
+  border:1px solid rgba(255,255,255,.62);
+  box-shadow:inset 0 14px 16px -10px rgba(255,255,255,.75),inset 0 -14px 16px -12px rgba(0,0,0,.4),0 8px 22px rgba(0,0,0,.32)}
+.mi.glass .mg{background:rgba(255,255,255,.10)}
+.mi.bub .mg{background:rgba(255,255,255,.24)}
+.mi.glass .ic{width:46%;height:46%}
+.mi.glass.dim{filter:opacity(.55)}
+.mi.owner .mg{background:#e8a33d;box-shadow:0 8px 22px rgba(0,0,0,.4)}
+.mi.owner .ic{width:62%;height:62%}
+.mi.bub .aico{border-radius:50%}
+.mi .lbl{display:none;position:absolute;bottom:calc(100% + 12px);left:50%;transform:translateX(-50%);white-space:nowrap;
+  padding:8px 22px;border-radius:30px;font-weight:700;font-size:28px;color:var(--text);background:var(--glass);border:2px solid rgba(255,255,255,.12)}
+.mi.tip .lbl{display:block}
+[dir="rtl"] .mi.flip .ic{transform:scaleX(-1)}
+/* Idle fade: the collapsed button turns faint and a little smaller until it is touched. The open cluster never does. */
+.mc{transition:transform 220ms var(--spring),opacity 450ms}
+.faded .mc{opacity:var(--idle,.35);transform:scale(.85)}
+.hot{position:absolute;width:64px;height:64px;pointer-events:auto}
+.hot-tl{left:0;top:0}.hot-tr{right:0;top:0}.hot-bl{left:0;bottom:0}.hot-br{right:0;bottom:0}
+
+#grid{position:absolute;inset:0;z-index:30;padding:40px 70px 40px;background:color-mix(in srgb,var(--bg) 90%,transparent);
+  backdrop-filter:blur(34px);-webkit-backdrop-filter:blur(34px);display:flex;flex-direction:column;gap:30px;
+  transform:translateX(-104%);visibility:hidden;transition:transform 300ms cubic-bezier(.22,1.15,.36,1),visibility 0s .3s}
+#grid.open{transform:none;visibility:visible;transition:transform 300ms cubic-bezier(.22,1.15,.36,1),visibility 0s}
+.g-head{display:flex;gap:24px;align-items:center;flex:none}
+.g-search{flex:1;display:flex;align-items:center;gap:20px;height:96px;padding:0 34px;border-radius:30px;background:var(--surface);border:2px solid var(--line)}
+.g-search:focus-within{border-color:var(--accent)}
+.g-search input{flex:1;height:100%;background:none;border:0;outline:none;font-size:36px}
+.g-body{flex:1;min-height:0;padding-bottom:20px}
+.g-body h3{font-size:30px;color:var(--muted);margin:10px 0 18px;letter-spacing:.5px}
+.g-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin-bottom:26px}
+.g-tile{display:flex;flex-direction:column;align-items:center;gap:12px;min-height:220px;padding:22px 10px;border-radius:30px;font-size:28px;text-align:center}
+.g-tile:hover,.g-tile:active{background:var(--surface)}
+.g-tile small{font-size:22px;color:var(--muted)}
+.aico.tool{--c:var(--accent);color:var(--accent-ink);background:var(--accent)}
+.g-empty{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:200px;font-size:40px}
+
+#sheet{position:absolute;inset:0;z-index:35;pointer-events:none}
+#sheet.open{pointer-events:auto}
+.sh-back{position:absolute;inset:0;background:rgba(0,0,0,.45);animation:fade 200ms}
+.sh-panel{position:absolute;left:50%;bottom:190px;transform:translateX(-50%);width:1500px;border-radius:40px;padding:36px;display:flex;flex-direction:column;gap:26px;animation:rise 300ms var(--spring)}
+@keyframes rise{from{opacity:0;transform:translate(-50%,60px)}}
+.sh-head h2{font-size:40px;font-weight:800}
+.sh-line{min-height:96px;font-size:32px}
+.sh-line.run{gap:20px;padding:12px 22px;border-radius:24px;background:var(--surface2)}.sh-line.run small{display:block;font-size:24px}.sh-line.run.off{opacity:.55}
+#sheet .hom-app .aico{border-radius:50%}
+.sh-tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.sh-tile{min-height:200px;border-radius:28px;background:var(--surface);border:2px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:30px}
+.sh-tile small{color:var(--muted);font-size:22px}
+.sh-tile.here{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 18%,var(--surface))}
+.sh-tile:active{transform:scale(.96)}
+
+/* Home: clock on the reading side, apps and quick actions beside it. No tiles for readings the car does not share. */
+#page.pg-home{background:linear-gradient(180deg,var(--bg),var(--surface),var(--bg))}
+#page.pg-home.photo{background-size:cover;background-position:center}
+.hom-ban{flex:none;display:flex;align-items:center;gap:22px;padding:20px 30px;border-radius:30px;background:var(--surface);border:2px solid var(--accent);font-size:32px}
+.hom-ban .ic{color:var(--accent)}
+.hom{flex:1;min-height:0;display:flex;gap:64px;padding-top:20px}
+.hom-l{width:720px;flex:none;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.hom-hi{font-size:30px}
+.hom-clock{font-size:190px;font-weight:700;line-height:200px;letter-spacing:-4px;display:flex;align-items:flex-end;gap:16px}
+.hom-clock small{font-size:36px;font-weight:800;color:var(--muted);letter-spacing:0;line-height:46px;padding-bottom:34px}
+.hom-date{font-size:36px;font-weight:800}
+.hom-trip{margin-top:30px;display:flex;align-items:center;gap:22px;padding:22px 30px;border-radius:30px;background:var(--surface);border:2px solid var(--line);text-align:start}
+.hom-trip small{display:block;font-size:24px;color:var(--muted)}.hom-trip b{font-size:32px}
+.hom-r{flex:1;min-width:0;display:flex;flex-direction:column;gap:14px}
+.hom-r h4{font-size:24px;font-weight:500;color:var(--muted);margin:0}.hom-r h4:not(:first-child){margin-top:18px}
+.hom-row{display:flex;gap:18px}
+.hom-app{width:168px;display:flex;flex-direction:column;align-items:center;gap:10px;padding:8px 0;border-radius:26px;font-size:24px;color:var(--muted)}
+.hom-app span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hom-row.sm .hom-app{width:132px}
+.hom-add i{width:136px;height:136px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center}
+.hom-q{display:flex;gap:16px;flex-wrap:wrap}
+/* Cabin: one card per other screen. */
+.hom-cab{display:flex;gap:18px}
+.cab{flex:1;min-width:0;display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:30px;background:var(--surface);border:2px solid var(--line)}
+.cab-top{display:flex;align-items:center;gap:16px}
+.cab-top small{display:block;font-size:24px;color:var(--muted)}.cab-top b{font-size:32px;white-space:nowrap}
+.cab-idle{width:72px;height:72px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:var(--muted);flex:none}
+.cab .row{display:flex;flex-direction:column;gap:12px}.cab .row .btn{justify-content:center}
+/* Every app icon on Home wears the same circle. */
+.hom .aico{border-radius:50%}
+.appwin{margin:auto;display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center}
+.appwin h1{font-size:72px}
+.pg-app{align-items:center;justify-content:center}

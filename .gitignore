@@ -1,0 +1,16 @@
+.DS_Store
+build/
+.gradle/
+local.properties
+*.keystore
+/probe/
+/skeleton/
+/cardata-logic/
+/core-logic/
+/tools/carprobe/build/
+/tools/carprobe/.gradle/
+/tools/carprobe/local.properties
+/tools/bardemo/build/
+/tools/bardemo/.gradle/
+/tools/bardemo/local.properties
+claudedocs/

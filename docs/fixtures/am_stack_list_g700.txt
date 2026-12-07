@@ -1,0 +1,20 @@
+RootTask id=1 bounds=[0,0][2560,1440] displayId=0 userId=0
+ configuration={1.0 ?mcc0mnc [en_SA] ldltr sw960dp w1707dp h813dp 240dpi xlrg long hdr land car night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2560, 1440) mAppBounds=Rect(0, 0 - 2560, 1309) mMaxBounds=Rect(0, 0 - 2560, 1440) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_0} s.697 fontWeightAdjustment=0}
+  taskId=2: com.autolink.app.u3d.launcher/com.autolink.hmi.carsettings.activity.SettingActivity bounds=[0,0][2560,1440] userId=0 visible=true topActivity=ComponentInfo{com.autolink.app.u3d.launcher/com.autolink.hmi.carsettings.activity.SettingActivity}
+
+RootTask id=913 bounds=[0,0][2560,1440] displayId=0 userId=0
+ configuration={1.0 ?mcc0mnc [en_SA] ldltr sw960dp w1707dp h813dp 240dpi xlrg long hdr land car night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2560, 1440) mAppBounds=Rect(0, 0 - 2560, 1309) mMaxBounds=Rect(0, 0 - 2560, 1440) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.697 fontWeightAdjustment=0}
+  taskId=913: com.plexapp.android/tv.plex.app.MainActivity bounds=[0,0][2560,1440] userId=0 visible=false topActivity=ComponentInfo{com.plexapp.android/tv.plex.app.MainActivity}
+
+RootTask id=938 bounds=[0,0][2560,1440] displayId=0 userId=0
+ configuration={1.0 ?mcc0mnc [en_SA] ldltr sw960dp w1707dp h813dp 240dpi xlrg long hdr land car night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2560, 1440) mAppBounds=Rect(0, 0 - 2560, 1309) mMaxBounds=Rect(0, 0 - 2560, 1440) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.697 fontWeightAdjustment=0}
+  taskId=938: org.smarttube.stable/com.liskovsoft.smartyoutubetv2.tv.ui.browse.BrowseActivity bounds=[0,0][2560,1440] userId=0 visible=false topActivity=ComponentInfo{org.smarttube.stable/com.liskovsoft.smartyoutubetv2.tv.ui.browse.BrowseActivity}
+
+RootTask id=940 bounds=[0,0][2560,1440] displayId=0 userId=0
+ configuration={1.0 ?mcc0mnc [en_SA] ldltr sw960dp w1707dp h813dp 240dpi xlrg long hdr land car night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2560, 1440) mAppBounds=Rect(0, 0 - 2560, 1309) mMaxBounds=Rect(0, 0 - 2560, 1440) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.697 fontWeightAdjustment=0}
+  taskId=940: app.mycar/app.mycar.MainActivity bounds=[0,0][2560,1440] userId=0 visible=false topActivity=ComponentInfo{app.mycar/app.mycar.MainActivity}
+
+RootTask id=923 bounds=[0,0][2560,1440] displayId=0 userId=0
+ configuration={1.0 ?mcc0mnc [en_SA] ldltr sw960dp w1707dp h813dp 240dpi xlrg long hdr land car night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2560, 1440) mAppBounds=Rect(0, 0 - 2560, 1309) mMaxBounds=Rect(0, 0 - 2560, 1440) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.697 fontWeightAdjustment=0}
+  taskId=923: app.organicmaps/app.organicmaps.DownloadResourcesActivity bounds=[0,0][2560,1440] userId=0 visible=false topActivity=ComponentInfo{app.organicmaps/app.organicmaps.MwmActivity}
+

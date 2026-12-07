@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">صقر</string>
+    <string name="shizuku_starting">جارٍ تشغيل Shizuku</string>
+    <string name="audio_zones_unavailable">هذه السيارة تستخدم وضع الصوت القديم ولا تتيح مناطق الصوت للتطبيقات.</string>
+    <string name="mirror_notification">مشاركة شاشة صقر</string>
+    <string name="mirror_stop">إيقاف العكس</string>
+    <string name="overlay_notification">زر صقر العائم</string>
+    <string name="overlay_open">فتح صقر</string>
+    <string name="overlay_hide_button">إخفاء</string>
+    <string name="overlay_show_button">إظهار زر صقر</string>
+    <string name="navigation_service_label">تنقل صقر</string>
+    <string name="navigation_service_description">يتيح لقائمة صقر استخدام الرجوع والرئيسية.</string>
+    <string name="gesture_unsupported">هذه السيارة لا تدعم الإيماءة.</string>
+    <string name="gesture_no_foreground_app">لا يوجد تطبيق لإرساله من الشاشة الرئيسية.</string>
+    <string name="navigation_enable_setup">فعّلها من الإعداد</string>
+    <string name="navigation_action_unavailable">إجراء التنقل هذا غير متاح.</string>
+    <string name="navigation_setup_unavailable">إعدادات إمكانية الوصول غير متاحة.</string>
+</resources>

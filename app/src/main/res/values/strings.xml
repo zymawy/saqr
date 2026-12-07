@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Saqr</string>
+    <string name="shizuku_starting">Starting Shizuku</string>
+    <string name="audio_zones_unavailable">This car uses legacy audio mode and does not expose audio zones to apps.</string>
+    <string name="mirror_notification">Saqr screen sharing</string>
+    <string name="mirror_stop">Stop mirroring</string>
+    <string name="overlay_notification">Saqr floating button</string>
+    <string name="overlay_open">Open Saqr</string>
+    <string name="overlay_hide_button">Hide</string>
+    <string name="overlay_show_button">Show Saqr button</string>
+    <string name="navigation_service_label">Saqr navigation</string>
+    <string name="navigation_service_description">Lets the Saqr menu use Back and Home.</string>
+    <string name="gesture_unsupported">Gesture not supported by this car.</string>
+    <string name="gesture_no_foreground_app">There is no app to send from the main display.</string>
+    <string name="navigation_enable_setup">Enable in setup</string>
+    <string name="navigation_action_unavailable">This navigation action is unavailable.</string>
+    <string name="navigation_setup_unavailable">Accessibility Settings is unavailable.</string>
+    <item name="overlay_button_host" type="id" />
+</resources>

@@ -1,0 +1,97 @@
+/* Arabic strings. Key = the English text used in the UI. Brand names stay Latin where Saudi users see them that way. */
+window.MC.AR = {
+  // stock chrome
+  'PM': 'م', 'Fri 27 Nov': 'الجمعة 27 نوفمبر', 'Driver A/C': 'مكيف السائق', 'Passenger A/C': 'مكيف الراكب',
+  'Home': 'الرئيسية', 'Navigation': 'الملاحة', 'Media': 'الوسائط', 'Phone': 'الهاتف', 'Vehicle': 'السيارة', 'Apps': 'التطبيقات',
+  'Previous': 'السابق', 'Next': 'التالي', 'Radio': 'الراديو',
+  // menu
+  'Back': 'رجوع', 'Close': 'إغلاق', 'Send to screen': 'إرسال إلى شاشة', 'MyCar menu': 'قائمة ماي كار', 'Closed': 'تم إغلاق', 'No app is open': 'لا يوجد تطبيق مفتوح',
+  'Already on Home': 'أنت في الرئيسية بالفعل', 'Opening': 'جارٍ فتح', 'Running on Main. This is a stand-in for the real app window.': 'يعمل على الشاشة الرئيسية. هذا مكان مؤقت لنافذة التطبيق الفعلية.',
+  'Cancel': 'إلغاء', 'Open screen mover': 'فتح نقل الشاشات', 'Main': 'الرئيسية', 'Rear': 'الخلفية', 'Roof': 'السقف', 'Strip L': 'الشريط الأيسر', 'Strip R': 'الشريط الأيمن',
+  // grid
+  'Search apps': 'ابحث في التطبيقات', 'No apps match': 'لا توجد تطبيقات مطابقة', 'Try another name': 'جرّب اسمًا آخر', 'System': 'النظام',
+  'Swipe from the edge to open all apps': 'اسحب من الحافة لفتح كل التطبيقات', 'App manager': 'مدير التطبيقات', 'MyCar': 'ماي كار',
+  // home
+  'Good evening': 'مساء الخير', 'ready to go': 'جاهزة للانطلاق', 'Outside': 'الخارج', 'Fuel range': 'مدى الوقود', 'Today': 'اليوم', 'Fuel level': 'مستوى الوقود',
+  'L': 'لتر', 'Kids scene': 'مشهد الأطفال', 'Trip scene': 'مشهد الرحلة', 'My car': 'سيارتي', 'SAR': 'ريال', 'SAR/L': 'ريال/لتر', 'Saqr': 'صقر',
+  // tabs
+  'Move screens': 'نقل الشاشات', 'Sound': 'الصوت', 'Settings': 'الإعدادات',
+  // mover
+  'Pick an app': 'اختر تطبيقًا', 'Only apps you installed are listed': 'تظهر فقط التطبيقات التي ثبّتّها', 'On': 'على', 'Not on a screen': 'ليس على شاشة',
+  'Pick a target screen': 'اختر الشاشة الهدف', 'Tap a screen on the cabin map to move': 'المس شاشة على خريطة المقصورة لنقل', 'Front of the car': 'مقدمة السيارة',
+  'Mirror': 'عكس الشاشة', 'Show the Main screen on another screen': 'اعرض الشاشة الرئيسية على شاشة أخرى', 'Mirror Main to': 'عكس الرئيسية إلى', 'Mirroring Main': 'عكس الشاشة الرئيسية',
+  'Mirroring Main to': 'عكس الرئيسية إلى', 'Mirror off': 'إيقاف العكس', 'Move to': 'نقل إلى', 'moved to': 'نُقل إلى', 'Idle': 'فارغة',
+  'Mirroring needs no app on the target. Moving an app removes it from its old screen.': 'العكس لا يحتاج تطبيقًا على الشاشة الهدف. نقل التطبيق يزيله من شاشته القديمة.',
+  // sound
+  'Where does each screen play sound?': 'من أين يصدر صوت كل شاشة؟', 'Pick the speakers per screen. The driver keeps navigation voice.': 'اختر السماعات لكل شاشة. يبقى صوت الملاحة للسائق.',
+  'Front': 'الأمامية', 'All': 'الكل', 'Headphones': 'سماعات الرأس', 'Front speakers': 'السماعات الأمامية', 'Rear speakers': 'السماعات الخلفية', 'All speakers': 'كل السماعات',
+  'Speakers for': 'سماعات', 'Volume': 'مستوى الصوت', 'Scenes': 'المشاهد', 'One tap sets screens and sound together': 'لمسة واحدة تضبط الشاشات والصوت معًا',
+  'Active': 'نشط', 'Activate': 'تفعيل', 'Delete': 'حذف', 'Delete scene': 'حذف المشهد', 'Add scene': 'إضافة مشهد', 'Scene on': 'تم تفعيل المشهد', 'New scene': 'مشهد جديد',
+  'Saves what is on each screen and where the sound plays right now.': 'يحفظ ما على كل شاشة ومكان تشغيل الصوت الآن.', 'Scene name, for example Desert camp': 'اسم المشهد، مثل رحلة البر',
+  'Save scene': 'حفظ المشهد', 'My scene': 'مشهدي', 'Scene saved': 'تم حفظ المشهد', 'Kids': 'الأطفال', 'Trip': 'رحلة',
+  // app manager
+  'Install from USB': 'تثبيت من USB', 'APK files on a USB stick': 'ملفات APK على فلاش USB', 'Install from URL': 'تثبيت من رابط', 'Paste a direct download link': 'الصق رابط تنزيل مباشر',
+  'Send from phone': 'إرسال من الهاتف', 'Scan a QR code, upload over Wi-Fi': 'امسح رمز QR وارفع عبر الواي فاي', 'Installed apps': 'التطبيقات المثبتة',
+  'Only apps you sideloaded. System apps are never listed or touched.': 'فقط التطبيقات التي ثبّتّها بنفسك. تطبيقات النظام لا تظهر ولا تُمس أبدًا.',
+  'updates available': 'تحديثات متاحة', 'Update all': 'تحديث الكل', 'Everything is up to date': 'كل شيء محدّث', 'Version': 'الإصدار', 'From': 'المصدر',
+  'Update': 'تحديث', 'Up to date': 'محدّث', 'Uninstall': 'إزالة', 'updated': 'تم تحديثه', 'installed': 'تم تثبيته', 'uninstalled': 'تمت إزالته',
+  'The app and its data are removed from the car.': 'سيتم حذف التطبيق وبياناته من السيارة.', 'To undo: install it again from USB, URL or your phone. A backup on USB restores its settings.': 'للتراجع: ثبّته مجددًا من USB أو رابط أو هاتفك. النسخة الاحتياطية على USB تعيد إعداداته.',
+  'new APK files found': 'ملفات APK جديدة', 'Install': 'تثبيت', 'Nothing new on this stick.': 'لا جديد على هذا الفلاش.', 'Nothing new to install': 'لا شيء جديد للتثبيت',
+  'The file is checked and you confirm before anything installs.': 'يتم فحص الملف وتؤكد أنت قبل أي تثبيت.', 'Download and install': 'تنزيل وتثبيت',
+  'Send an app from your phone': 'أرسل تطبيقًا من هاتفك', 'Scan the code with your phone camera.': 'امسح الرمز بكاميرا هاتفك.', 'Pick an APK file on the phone.': 'اختر ملف APK من الهاتف.',
+  'It uploads over Wi-Fi. You confirm on the car.': 'يُرفع عبر الواي فاي وتؤكد على السيارة.', 'Simulate phone upload': 'محاكاة الرفع من الهاتف',
+  'F-Droid': 'F-Droid', 'GitHub': 'GitHub', 'USB': 'USB', 'Phone': 'الهاتف', 'URL': 'رابط', 'Organic Maps': 'أورجانيك مابس',
+  // dashboard
+  'Fuel log': 'سجل الوقود', 'Cost and idle': 'التكلفة والتوقف', 'Health': 'الحالة', 'Service': 'الصيانة', 'Off-road': 'الطرق الوعرة', 'Trips': 'الرحلات', 'trips': 'رحلات',
+  'Distance': 'المسافة', 'Driving time': 'مدة القيادة', 'Fuel cost': 'تكلفة الوقود', 'Fuel used': 'الوقود المستهلك', 'Average': 'المتوسط', 'L/100 km': 'لتر/100 كم',
+  'This week': 'هذا الأسبوع', 'Distance per day': 'المسافة في اليوم', 'Sat': 'السبت', 'Sun': 'الأحد', 'Mon': 'الاثنين', 'Tue': 'الثلاثاء', 'Wed': 'الأربعاء', 'Thu': 'الخميس', 'Fri': 'الجمعة',
+  'Idle time': 'وقت التوقف', 'Parked with the engine on': 'متوقفة والمحرك يعمل', 'Parked with the engine on, A/C running': 'متوقفة والمحرك والمكيف يعملان', 'About': 'حوالي',
+  'Driving style': 'أسلوب القيادة', 'Harsh events today': 'أحداث القيادة الحادة اليوم', 'Hard accelerations': 'تسارع حاد', 'Hard brakes': 'فرملة حادة', 'Latest trips': 'آخر الرحلات', 'All trips': 'كل الرحلات',
+  'Recorded automatically from ignition on to off': 'تُسجَّل تلقائيًا من تشغيل المحرك حتى إيقافه', 'Export CSV': 'تصدير CSV', 'trips.csv saved to the USB stick': 'تم حفظ trips.csv على فلاش USB',
+  'avg': 'متوسط', 'Yesterday': 'أمس', 'Wed 25 Nov': 'الأربعاء 25 نوفمبر', 'Route map placeholder': 'مكان خريطة المسار', 'Route map placeholder - offline tiles load here': 'مكان الخريطة - تُحمَّل هنا بلاط الخريطة دون إنترنت',
+  'Speed': 'السرعة', 'minutes': 'دقائق', 'Top speed': 'أعلى سرعة', 'Idle': 'فارغة', 'Fuel': 'الوقود', 'Cost': 'التكلفة', 'Climb': 'الصعود', 'Hard accel / brake': 'تسارع / فرملة حادة', 'm': 'م',
+  'Fill-up detected': 'تم رصد تعبئة وقود', 'Today 06:50': 'اليوم 06:50', 'level': 'المستوى', 'to': 'إلى', 'Save fill-up': 'حفظ التعبئة', 'Fill-up saved': 'تم حفظ التعبئة',
+  'Date': 'التاريخ', 'Station': 'المحطة', 'Grade': 'الدرجة', 'Liters': 'اللترات', 'Total': 'الإجمالي', 'Odometer': 'عداد المسافة', 'Fill-ups': 'تعبئات الوقود', 'Detected from the fuel level jump': 'تُرصد من قفزة مستوى الوقود',
+  'Fuel price': 'سعر الوقود', 'Default prices, change them in Settings': 'الأسعار الافتراضية، غيّرها من الإعدادات', 'Average use': 'متوسط الاستهلاك', 'Tank': 'الخزان', 'Full tank range': 'مدى الخزان الممتلئ', 'Edit prices': 'تعديل الأسعار',
+  '24 Nov': '24 نوفمبر', '17 Nov': '17 نوفمبر', '9 Nov': '9 نوفمبر', '1 Nov': '1 نوفمبر', '23 Oct': '23 أكتوبر', '27 Nov': '27 نوفمبر',
+  'Station A': 'المحطة أ', 'Petromin - Downtown': 'بترومين - وسط المدينة', 'Aldrees - King Fahd Rd': 'الدريس - طريق الملك فهد', 'Aramco - Hittin': 'أرامكو - حطين', 'Station B': 'المحطة ب',
+  'Monthly fuel cost': 'تكلفة الوقود الشهرية', 'SAR per month, November so far': 'ريال شهريًا، نوفمبر حتى الآن', 'Jun': 'يونيو', 'Jul': 'يوليو', 'Aug': 'أغسطس', 'Sep': 'سبتمبر', 'Oct': 'أكتوبر', 'Nov': 'نوفمبر',
+  'Cost summary': 'ملخص التكلفة', 'This month': 'هذا الشهر', 'Cost per 100 km': 'التكلفة لكل 100 كم', 'Cost per km': 'التكلفة لكل كم', 'Distance this month': 'مسافة هذا الشهر', 'Fuel this month': 'وقود هذا الشهر', 'Week': 'الأسبوع',
+  'Tire pressure': 'ضغط الإطارات', 'Recommended': 'الموصى به', 'Front left': 'أمامي أيسر', 'Front right': 'أمامي أيمن', 'Rear left': 'خلفي أيسر', 'Rear right': 'خلفي أيمن', 'Low': 'منخفض',
+  'Coolant': 'سائل التبريد', '12V battery': 'بطارية 12 فولت', 'Normal': 'طبيعي', 'Healthy': 'سليمة', 'Very hot': 'حار جدًا', 'Warning history': 'سجل التنبيهات',
+  'Rear right tire pressure low': 'ضغط الإطار الخلفي الأيمن منخفض', 'Washer fluid reminder cleared': 'تم إلغاء تذكير ماء الزجاج', 'Service reminder: oil in 1,600 km': 'تذكير الصيانة: الزيت بعد 1,600 كم',
+  '2 days ago': 'قبل يومين', '9 days ago': 'قبل 9 أيام', '12 days ago': 'قبل 12 يومًا',
+  'Service reminders': 'تذكيرات الصيانة', 'your own intervals': 'بفتراتك الخاصة', 'Add reminder': 'إضافة تذكير', 'left': 'متبقي', 'days left': 'يومًا متبقيًا', 'Due soon': 'قريبًا', 'On track': 'في الموعد',
+  'Engine oil and filter': 'زيت المحرك والفلتر', 'Tire rotation': 'تبديل مواضع الإطارات', 'Air filter': 'فلتر الهواء', 'Brake fluid': 'زيت الفرامل', 'Periodic inspection (Fahs)': 'الفحص الدوري',
+  'New service reminder': 'تذكير صيانة جديد', 'Name, for example Cabin filter': 'الاسم، مثل فلتر المكيف', 'Every': 'كل', 'Save': 'حفظ', 'Cabin filter': 'فلتر المكيف', 'Reminder added': 'تمت إضافة التذكير',
+  'Tilt': 'الميلان', 'Steep, drive slowly': 'منحدر شديد، قُد ببطء', 'Within safe range': 'ضمن المدى الآمن', 'Roll': 'الدوران الجانبي', 'Pitch': 'الميلان الأمامي', 'Simulate another slope': 'محاكاة منحدر آخر',
+  'Altitude': 'الارتفاع', '4WD mode': 'وضع الدفع الرباعي', 'Off': 'مغلق', 'Rear differential lock': 'قفل الدفرنس الخلفي', 'Heading': 'الاتجاه', 'NE': 'شمال شرق',
+  // trips
+  'Home': 'المنزل', 'Boulevard': 'البوليفارد', 'Mall': 'المول', 'Office': 'المكتب', 'Downtown': 'وسط المدينة', 'Desert camp (off-road)': 'مخيم البر (برّي)',
+  // settings
+  'Car nickname': 'اسم السيارة', 'App name': 'اسم التطبيق', 'Photo': 'الصورة', 'Dusk dunes': 'كثبان الغروب', 'Night': 'ليل', 'Your photo': 'صورتك', 'Choose photo': 'اختر صورة',
+  'Look': 'المظهر', 'Theme colour': 'لون السمة', 'Mode': 'الوضع', 'Dark': 'داكن', 'Light': 'فاتح', 'Language': 'اللغة', 'English': 'English',
+  'Floating menu': 'القائمة العائمة', 'Menu side': 'جهة القائمة', 'Left': 'يسار', 'Right': 'يمين', 'Icon size': 'حجم الأيقونات', 'Small': 'صغير', 'Medium': 'متوسط', 'Large': 'كبير',
+  'Pinned apps': 'التطبيقات المثبتة', 'Choose 4 to 6': 'اختر من 4 إلى 6', 'Keep at least 4 pinned apps': 'أبقِ 4 تطبيقات مثبتة على الأقل', 'At most 6 pinned apps': 'الحد الأقصى 6 تطبيقات مثبتة',
+  'Units': 'الوحدات', 'Temperature': 'درجة الحرارة', 'Default grade': 'الدرجة الافتراضية', 'System toggles': 'مفاتيح النظام', 'All off by default. Each one asks you to confirm.': 'كلها مغلقة افتراضيًا. كل مفتاح يطلب منك التأكيد.',
+  'Brightness control': 'التحكم بالسطوع', 'Clock sync': 'مزامنة الساعة', 'ADAS voice mute': 'كتم تنبيهات ADAS الصوتية', 'Pedestrian alert sound': 'صوت تنبيه المشاة',
+  'Overrides the car auto brightness. A screen that is too dark at night is a safety risk.': 'يتجاوز السطوع التلقائي للسيارة. الشاشة المظلمة جدًا ليلًا خطر على السلامة.',
+  'Sets the car clock from network time. A wrong source puts the clock hours off.': 'يضبط ساعة السيارة من وقت الشبكة. مصدر خاطئ قد يُزيح الساعة بساعات.',
+  'Silences lane and collision voice warnings. Warning icons stay on the cluster. Not recommended.': 'يكتم تنبيهات المسار والتصادم الصوتية. تبقى أيقونات التنبيه في العدادات. غير موصى به.',
+  'Mutes the outside sound that warns people near the car at low speed. Not recommended, it protects people outside.': 'يكتم الصوت الخارجي الذي ينبّه المارة بالقرب من السيارة عند السرعة المنخفضة. غير موصى به، فهو يحمي من حول السيارة.',
+  'Switch this off here, then set brightness to Auto in the stock display settings.': 'أوقفه من هنا، ثم اضبط السطوع على تلقائي من إعدادات الشاشة الأصلية.',
+  'Switch this off here, then set the time in the stock Settings, Date and time.': 'أوقفه من هنا، ثم اضبط الوقت من الإعدادات الأصلية، التاريخ والوقت.',
+  'Switch this off. Voice warnings return at once.': 'أوقف هذا المفتاح. تعود التنبيهات الصوتية فورًا.', 'Switch this off. The sound returns at once.': 'أوقف هذا المفتاح. يعود الصوت فورًا.',
+  'Turn on': 'تشغيل', 'How to undo': 'طريقة التراجع', 'on': 'يعمل', 'off': 'متوقف',
+  // units + misc
+  'km': 'كم', 'mi': 'ميل', 'km/h': 'كم/س', 'mph': 'ميل/س', 'bar': 'بار', 'psi': 'psi', 'kPa': 'kPa', 'h': 'س', 'min': 'د',
+  // devices
+  'Now playing on Rear': 'يعمل الآن على الخلفية', 'Captain Sabah - episode 12': 'الكابتن صباح - الحلقة 12', 'Ready': 'جاهز', 'Pause': 'إيقاف مؤقت', 'Play': 'تشغيل',
+  'Rear A/C': 'مكيف الخلف', 'Fan': 'المروحة', 'Rear screen is idle': 'الشاشة الخلفية فارغة', 'Send an app here from the Screen mover': 'أرسل تطبيقًا إلى هنا من نقل الشاشات',
+  'Roof screen is idle': 'شاشة السقف فارغة', 'Playing on Roof': 'يعمل على السقف', 'Strip L is idle': 'الشريط الأيسر فارغ', 'Strip R is idle': 'الشريط الأيمن فارغ',
+  'Turn right onto King Fahd Rd': 'انعطف يمينًا إلى طريق الملك فهد', 'then Exit 12 toward Boulevard': 'ثم المخرج 12 باتجاه البوليفارد', 'arrival': 'الوصول',
+  'Tamally Maak': 'تملّي معاك', 'Amr Diab': 'عمرو دياب', 'Next prayer': 'الصلاة القادمة', 'Isha': 'العشاء', 'in 49 min': 'بعد 49 دقيقة',
+  // app names
+  'NewPipe': 'نيو بايب', 'Anghami': 'أنغامي', 'VLC': 'في إل سي', 'Quran Android': 'القرآن الكريم', 'Kids TV': 'تلفزيون الأطفال', 'Files': 'الملفات', 'Browser': 'المتصفح',
+  'Prayer Times': 'مواقيت الصلاة', 'Weather': 'الطقس', 'Podcasts': 'البودكاست', 'Calendar': 'التقويم', 'Dashcam': 'كاميرا الطريق', 'Surround View': 'الكاميرا المحيطية'
+};
